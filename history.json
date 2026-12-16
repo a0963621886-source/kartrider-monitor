@@ -286,5 +286,23 @@
     "cat": "游戏新闻",
     "dat": "2026-12-10",
     "recorded_at": "2026-12-10 08:23:14"
+  },
+  "https://popkart.tiancity.com/homepage/article/2026/12/08/i1f3d6.html": {
+    "title": "网络波动公告",
+    "cat": "系统公告",
+    "dat": "2026-12-07",
+    "recorded_at": "2026-12-16 18:27:02"
+  },
+  "https://popkart.tiancity.com/homepage/article/2026/12/16/i1ifq2.html": {
+    "title": "2026年12月16日往期道具回收",
+    "cat": "系统公告",
+    "dat": "2026-12-16",
+    "recorded_at": "2026-12-16 18:27:04"
+  },
+  "https://popkart.tiancity.com/homepage/article/2026/12/16/i1ihp3.html": {
+    "title": "2026年12月17日例行维护公告",
+    "cat": "系统公告",
+    "dat": "2026-12-16",
+    "recorded_at": "2026-12-16 18:27:16"
   }
 }
